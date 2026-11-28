@@ -3,8 +3,8 @@
   "publisher": "Δεξιότητες με Τραγούδι",
   "site_url": "https://dexiotitesmetragoudi.github.io",
   "language": "el",
-  "count": 23,
-  "updated_at": "2026-11-25T15:00:26+00:00",
+  "count": 24,
+  "updated_at": "2026-11-28T15:00:09+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "den-boro-akoma",
+      "language": "el",
+      "title": "Δεν Μπορώ… Ακόμα",
+      "skill": "Μάθηση & Προσπάθεια",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "🌐 Επισκεφθείτε το site μας για περισσότερα: dexiotitesmetragoudi.github.io — δωρεάν ζωγραφιές, κουίζ & πτυχίο!",
+      "published_at": "2026-11-28T15:00:09+00:00",
+      "page_url": "https://dexiotitesmetragoudi.github.io/tragoudia/den-boro-akoma/",
+      "video_url": "https://www.youtube.com/watch?v=ZdPDWLkMt50",
+      "thumbnail_url": "https://dexiotitesmetragoudi.github.io/tragoudia/den-boro-akoma/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/den-boro-akoma/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/den-boro-akoma/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/den-boro-akoma/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Ζωγράφισε κάτι που δεν μπορείς ακόμα. Πρόσθεσε ένα μικρό βήμα για εξάσκηση και κάποιον που μπορεί να σε βοηθήσει.",
+      "discussion_prompts": [
+        "Τι είναι κάτι που δεν μπορείς ακόμα;",
+        "Ποιος μπορεί να σε βοηθήσει σε ένα μικρό βήμα;",
+        "Τι μπορείς να δοκιμάσεις διαφορετικά;"
+      ],
+      "lesson": null,
+      "quiz_url": "https://dexiotitesmetragoudi.github.io/tragoudia/den-boro-akoma/#quiz",
+      "certificate": {
+        "url": "https://dexiotitesmetragoudi.github.io/tragoudia/den-boro-akoma/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "i-seira-sou-i-seira-mou",
       "language": "el",
