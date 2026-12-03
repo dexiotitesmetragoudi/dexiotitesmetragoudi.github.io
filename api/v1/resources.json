@@ -3,8 +3,8 @@
   "publisher": "Δεξιότητες με Τραγούδι",
   "site_url": "https://dexiotitesmetragoudi.github.io",
   "language": "el",
-  "count": 24,
-  "updated_at": "2026-11-28T15:00:09+00:00",
+  "count": 25,
+  "updated_at": "2026-12-01T15:00:23+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "anarotiemai-giati",
+      "language": "el",
+      "title": "Αναρωτιέμαι… Γιατί",
+      "skill": "Περιέργεια & Ερωτήσεις",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "Η Μία παρατηρεί ένα σαλιγκάρι, ο Τζέι και οι φίλοι του δοκιμάζουν καλαμάκια και η Λίλι κοιτάζει και ζωγραφίζει το φεγγάρι. Ένα τραγούδι για τις απορίες και την περιέργεια.",
+      "published_at": "2026-12-01T15:00:23+00:00",
+      "page_url": "https://dexiotitesmetragoudi.github.io/tragoudia/anarotiemai-giati/",
+      "video_url": "https://www.youtube.com/watch?v=IziHZ9_s5ao",
+      "thumbnail_url": "https://dexiotitesmetragoudi.github.io/tragoudia/anarotiemai-giati/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/anarotiemai-giati/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/anarotiemai-giati/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/anarotiemai-giati/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Ζωγράφισε κάτι για το οποίο έχεις απορίες. Με έναν μεγάλο, σχεδίασε έναν ασφαλή τρόπο να το παρατηρήσεις ή να βρεις πληροφορίες.",
+      "discussion_prompts": [
+        "Για ποιο πράγμα έχεις απορίες;",
+        "Πώς μπορούμε να ψάξουμε με ασφάλεια;",
+        "Τι άλλαξε ανάμεσα στις παρατηρήσεις σου;"
+      ],
+      "lesson": null,
+      "quiz_url": "https://dexiotitesmetragoudi.github.io/tragoudia/anarotiemai-giati/#quiz",
+      "certificate": {
+        "url": "https://dexiotitesmetragoudi.github.io/tragoudia/anarotiemai-giati/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "den-boro-akoma",
       "language": "el",
