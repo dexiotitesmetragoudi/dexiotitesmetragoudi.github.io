@@ -3,8 +3,8 @@
   "publisher": "Δεξιότητες με Τραγούδι",
   "site_url": "https://dexiotitesmetragoudi.github.io",
   "language": "el",
-  "count": 25,
-  "updated_at": "2026-12-01T15:00:23+00:00",
+  "count": 26,
+  "updated_at": "2026-12-04T15:00:16+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "skeftomai-prin-dialekso",
+      "language": "el",
+      "title": "Σκέφτομαι Πριν Διαλέξω",
+      "skill": "Σκέψη & Επιλογές",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "Ο Μαξ διαλέγει ασφαλέστερο μονοπάτι, η Μία προτιμά το τετράδιο και ο Τζέι με τη Ρόζι βρίσκουν δεύτερη καρέκλα. Ένα τραγούδι για τη σκέψη πριν από την επιλογή.",
+      "published_at": "2026-12-04T15:00:16+00:00",
+      "page_url": "https://dexiotitesmetragoudi.github.io/tragoudia/skeftomai-prin-dialekso/",
+      "video_url": "https://www.youtube.com/watch?v=hysIJGCo39U",
+      "thumbnail_url": "https://dexiotitesmetragoudi.github.io/tragoudia/skeftomai-prin-dialekso/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/skeftomai-prin-dialekso/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/skeftomai-prin-dialekso/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/skeftomai-prin-dialekso/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Ζωγράφισε δύο επιλογές. Με έναν μεγάλο, συζήτησε τι μπορεί να γίνει. Κύκλωσε μια ασφαλή, καλή ή χρήσιμη επιλογή.",
+      "discussion_prompts": [
+        "Τι παρατήρησες στο τραγούδι;",
+        "Πώς ένιωσαν οι φίλοι;",
+        "Πού μπορούμε να εξασκήσουμε αυτή τη δεξιότητα στο σπίτι;"
+      ],
+      "lesson": null,
+      "quiz_url": "https://dexiotitesmetragoudi.github.io/tragoudia/skeftomai-prin-dialekso/#quiz",
+      "certificate": {
+        "url": "https://dexiotitesmetragoudi.github.io/tragoudia/skeftomai-prin-dialekso/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "anarotiemai-giati",
       "language": "el",
