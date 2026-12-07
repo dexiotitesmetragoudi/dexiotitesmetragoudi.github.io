@@ -3,8 +3,8 @@
   "publisher": "Δεξιότητες με Τραγούδι",
   "site_url": "https://dexiotitesmetragoudi.github.io",
   "language": "el",
-  "count": 26,
-  "updated_at": "2026-12-04T15:00:16+00:00",
+  "count": 27,
+  "updated_at": "2026-12-07T15:00:15+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "alli-mia-prospatheia",
+      "language": "el",
+      "title": "Άλλη Μια Προσπάθεια",
+      "skill": "Επιμονή & Ξεκούραση",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "Ο Μαξ αλλάζει τη βάση του πύργου, η Λίλι ξεκουράζεται και ξαναδοκιμάζει τα πατίνια και ο Τζέι εξασκείται αργά στον ρυθμό. Προσπαθώ, μαθαίνω, ξεκουράζομαι, επιστρέφω.",
+      "published_at": "2026-12-07T15:00:15+00:00",
+      "page_url": "https://dexiotitesmetragoudi.github.io/tragoudia/alli-mia-prospatheia/",
+      "video_url": "https://www.youtube.com/watch?v=Uxi3Ylx9IB8",
+      "thumbnail_url": "https://dexiotitesmetragoudi.github.io/tragoudia/alli-mia-prospatheia/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/alli-mia-prospatheia/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/alli-mia-prospatheia/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/alli-mia-prospatheia/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Ζωγράφισε κάτι για εξάσκηση. Με έναν μεγάλο, διάλεξε ένα μικρό βήμα, έναν διαφορετικό τρόπο και χρόνο για ξεκούραση.",
+      "discussion_prompts": [
+        "Τι παρατήρησες στο τραγούδι;",
+        "Πώς ένιωσαν οι φίλοι;",
+        "Πού μπορούμε να εξασκήσουμε αυτή τη δεξιότητα στο σπίτι;"
+      ],
+      "lesson": null,
+      "quiz_url": "https://dexiotitesmetragoudi.github.io/tragoudia/alli-mia-prospatheia/#quiz",
+      "certificate": {
+        "url": "https://dexiotitesmetragoudi.github.io/tragoudia/alli-mia-prospatheia/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "skeftomai-prin-dialekso",
       "language": "el",
