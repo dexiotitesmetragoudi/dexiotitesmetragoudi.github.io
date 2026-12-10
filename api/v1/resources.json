@@ -3,8 +3,8 @@
   "publisher": "Δεξιότητες με Τραγούδι",
   "site_url": "https://dexiotitesmetragoudi.github.io",
   "language": "el",
-  "count": 27,
-  "updated_at": "2026-12-07T15:00:15+00:00",
+  "count": 28,
+  "updated_at": "2026-12-10T15:00:26+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "sygnomi-as-to-diorthoso",
+      "language": "el",
+      "title": "Συγγνώμη — Ας το Διορθώσω",
+      "skill": "Συγγνώμη & Υπευθυνότητα",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "🌐 Επισκεφθείτε το site μας για περισσότερα: dexiotitesmetragoudi.github.io — δωρεάν ζωγραφιές, κουίζ & πτυχίο!",
+      "published_at": "2026-12-10T15:00:26+00:00",
+      "page_url": "https://dexiotitesmetragoudi.github.io/tragoudia/sygnomi-as-to-diorthoso/",
+      "video_url": "https://www.youtube.com/watch?v=cbj55u3rg80",
+      "thumbnail_url": "https://dexiotitesmetragoudi.github.io/tragoudia/sygnomi-as-to-diorthoso/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/sygnomi-as-to-diorthoso/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/sygnomi-as-to-diorthoso/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/sygnomi-as-to-diorthoso/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Ζωγράφισε ένα λάθος και πώς θα βοηθήσεις.\nΠες: Εγώ το έκανα. Συγγνώμη. Πώς μπορώ να βοηθήσω;\nΆκου χωρίς να απαιτείς άμεση συγχώρεση.",
+      "discussion_prompts": [
+        "Τι έγινε και ποιος στενοχωρήθηκε;",
+        "Πώς μπορείς να ακούσεις και να ρωτήσεις πώς θα βοηθήσεις;",
+        "Τι μπορείς να δοκιμάσεις διαφορετικά την επόμενη φορά;"
+      ],
+      "lesson": null,
+      "quiz_url": "https://dexiotitesmetragoudi.github.io/tragoudia/sygnomi-as-to-diorthoso/#quiz",
+      "certificate": {
+        "url": "https://dexiotitesmetragoudi.github.io/tragoudia/sygnomi-as-to-diorthoso/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "alli-mia-prospatheia",
       "language": "el",
