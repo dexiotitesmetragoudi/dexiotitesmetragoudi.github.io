@@ -3,8 +3,8 @@
   "publisher": "Δεξιότητες με Τραγούδι",
   "site_url": "https://dexiotitesmetragoudi.github.io",
   "language": "el",
-  "count": 28,
-  "updated_at": "2026-12-10T15:00:26+00:00",
+  "count": 29,
+  "updated_at": "2026-12-19T15:00:13+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "to-pio-omorfo-doro-einai-i-kalosyni",
+      "language": "el",
+      "title": "Το Πιο Όμορφο Δώρο Είναι η Καλοσύνη",
+      "skill": "Καλοσύνη, Μοίρασμα & Ευγνωμοσύνη",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "Ο Μαξ και ο Τζέι βοηθούν με τα φωτάκια, η Λίλι μοιράζει μπισκότα και η Ρόζι χαίρεται που είναι όλοι μαζί. Χριστουγεννιάτικο τραγούδι για καλοσύνη, μοίρασμα και ευγνωμοσύνη. https://dexiotitesmetragoudi.github.io/",
+      "published_at": "2026-12-19T15:00:13+00:00",
+      "page_url": "https://dexiotitesmetragoudi.github.io/tragoudia/to-pio-omorfo-doro-einai-i-kalosyni/",
+      "video_url": "https://www.youtube.com/watch?v=3uTLgWv3spc",
+      "thumbnail_url": "https://dexiotitesmetragoudi.github.io/tragoudia/to-pio-omorfo-doro-einai-i-kalosyni/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/to-pio-omorfo-doro-einai-i-kalosyni/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/to-pio-omorfo-doro-einai-i-kalosyni/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/to-pio-omorfo-doro-einai-i-kalosyni/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Ζωγράφισε ένα καλό δώρο χωρίς κουτί.\nΜε έναν μεγάλο, βρες έναν τρόπο να βοηθήσεις ή να μοιραστείς.\nΜπορείς να πεις και ευχαριστώ.",
+      "discussion_prompts": [
+        "Τι όμορφο δώρο μπορείς να δώσεις χωρίς κουτί;",
+        "Σε ποιον μπορείς να προσφέρεις βοήθεια;",
+        "Για τι νιώθεις ευγνωμοσύνη σήμερα;"
+      ],
+      "lesson": null,
+      "quiz_url": "https://dexiotitesmetragoudi.github.io/tragoudia/to-pio-omorfo-doro-einai-i-kalosyni/#quiz",
+      "certificate": {
+        "url": "https://dexiotitesmetragoudi.github.io/tragoudia/to-pio-omorfo-doro-einai-i-kalosyni/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "sygnomi-as-to-diorthoso",
       "language": "el",
