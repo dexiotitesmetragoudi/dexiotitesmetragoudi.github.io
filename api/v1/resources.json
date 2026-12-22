@@ -3,8 +3,8 @@
   "publisher": "Δεξιότητες με Τραγούδι",
   "site_url": "https://dexiotitesmetragoudi.github.io",
   "language": "el",
-  "count": 29,
-  "updated_at": "2026-12-19T15:00:13+00:00",
+  "count": 30,
+  "updated_at": "2026-12-22T15:00:18+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "ta-christougenna-theloun-ypomoni",
+      "language": "el",
+      "title": "Τα Χριστούγεννα Θέλουν Υπομονή",
+      "skill": "Υπομονή & Σειρά",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "Η Μία περιμένει να κρυώσουν τα μπισκότα, ο Μαξ και ο Τζέι παίρνουν σειρά και η Ρόζι βοηθά όσο περιμένει τα δώρα. Τραγούδι για υπομονή και χαρά στη στιγμή. https://dexiotitesmetragoudi.github.io/",
+      "published_at": "2026-12-22T15:00:18+00:00",
+      "page_url": "https://dexiotitesmetragoudi.github.io/tragoudia/ta-christougenna-theloun-ypomoni/",
+      "video_url": "https://www.youtube.com/watch?v=3iTPknkq-ps",
+      "thumbnail_url": "https://dexiotitesmetragoudi.github.io/tragoudia/ta-christougenna-theloun-ypomoni/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/ta-christougenna-theloun-ypomoni/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/ta-christougenna-theloun-ypomoni/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/ta-christougenna-theloun-ypomoni/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Ζωγράφισε κάτι που χαίρεσαι όσο περιμένεις.\nΜε έναν μεγάλο, δοκίμασε μια ήρεμη ανάσα\nκαι συμφωνήστε ποιος έχει σειρά.",
+      "discussion_prompts": [
+        "Τι σε βοηθά όταν η αναμονή είναι δύσκολη;",
+        "Πώς παίρνουμε σειρά δίκαια;",
+        "Τι μπορούμε να χαρούμε όσο περιμένουμε;"
+      ],
+      "lesson": null,
+      "quiz_url": "https://dexiotitesmetragoudi.github.io/tragoudia/ta-christougenna-theloun-ypomoni/#quiz",
+      "certificate": {
+        "url": "https://dexiotitesmetragoudi.github.io/tragoudia/ta-christougenna-theloun-ypomoni/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "to-pio-omorfo-doro-einai-i-kalosyni",
       "language": "el",
