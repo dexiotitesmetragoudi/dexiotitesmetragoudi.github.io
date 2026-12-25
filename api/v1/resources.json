@@ -3,8 +3,8 @@
   "publisher": "Δεξιότητες με Τραγούδι",
   "site_url": "https://dexiotitesmetragoudi.github.io",
   "language": "el",
-  "count": 30,
-  "updated_at": "2026-12-22T15:00:18+00:00",
+  "count": 31,
+  "updated_at": "2026-12-25T15:00:39+00:00",
   "usage": {
     "cost": "free",
     "stated_scope": "home_and_classroom_use",
@@ -20,6 +20,51 @@
     "accepts_child_personal_data": false
   },
   "resources": [
+    {
+      "id": "ftiachnoume-ta-christougenna-mazi",
+      "language": "el",
+      "title": "Φτιάχνουμε τα Χριστούγεννα Μαζί",
+      "skill": "Συνεργασία & Βοήθεια",
+      "age_range": {
+        "min": 3,
+        "max": 8
+      },
+      "description": "Ο Μαξ, η Μία, ο Τζέι, η Λίλι και η Ρόζι μοιράζονται τις δουλειές, μαζεύουν τα πεσμένα στολίδια και προσέχουν τι χρειάζεται στη γιορτή. Τραγούδι για συνεργασία και συμμετοχή. https://dexiotitesmetragoudi.github.io/",
+      "published_at": "2026-12-25T15:00:39+00:00",
+      "page_url": "https://dexiotitesmetragoudi.github.io/tragoudia/ftiachnoume-ta-christougenna-mazi/",
+      "video_url": "https://www.youtube.com/watch?v=AW5eBB0qYxk",
+      "thumbnail_url": "https://dexiotitesmetragoudi.github.io/tragoudia/ftiachnoume-ta-christougenna-mazi/video.jpg",
+      "downloads": [
+        {
+          "type": "lyrics",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/ftiachnoume-ta-christougenna-mazi/lyrics.pdf"
+        },
+        {
+          "type": "activity_sheet",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/ftiachnoume-ta-christougenna-mazi/activity-sheet.pdf"
+        },
+        {
+          "type": "coloring_pages",
+          "format": "application/pdf",
+          "url": "https://dexiotitesmetragoudi.github.io/tragoudia/ftiachnoume-ta-christougenna-mazi/coloring-pages.pdf"
+        }
+      ],
+      "activity_prompt": "Ζωγράφισε μια μικρή δουλειά που κάνεις με ασφάλεια.\nΜε έναν μεγάλο, διαλέξτε διαφορετικές δουλειές\nκαι συνεργαστείτε για τον ίδιο στόχο.",
+      "discussion_prompts": [
+        "Ποια μικρή δουλειά μπορείς να διαλέξεις;",
+        "Πώς βοηθάμε όταν κάτι πάει στραβά;",
+        "Μπορούν διαφορετικές δουλειές να έχουν τον ίδιο στόχο;"
+      ],
+      "lesson": null,
+      "quiz_url": "https://dexiotitesmetragoudi.github.io/tragoudia/ftiachnoume-ta-christougenna-mazi/#quiz",
+      "certificate": {
+        "url": "https://dexiotitesmetragoudi.github.io/tragoudia/ftiachnoume-ta-christougenna-mazi/#quiz",
+        "creation": "local_browser",
+        "is_qualification": false
+      }
+    },
     {
       "id": "ta-christougenna-theloun-ypomoni",
       "language": "el",
